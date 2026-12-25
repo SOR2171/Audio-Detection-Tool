@@ -2,6 +2,14 @@
 
 ([简体中文](./README-CN.md) / English)
 
+> [!IMPORTANT]
+> **Repository Moved**
+>
+> This repository is no longer maintained. Active development of **AudioDetectionTool** has moved to:
+> 👉 **[SOR2171/Audio-Detection-Tool_FFmpegKit](https://github.com/SOR2171/Audio-Detection-Tool_FFmpegKit)**
+>
+> The new repository integrates a custom audio-only FFmpegKit build (LGPL-3.0). Please head there for the latest releases, issues, and pull requests.
+
 ## Overview
 
 This application aims to detect audio input from the user
